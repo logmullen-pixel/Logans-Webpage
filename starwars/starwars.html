@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Love for Star Wars</title>
+
+    <!-- Linking to our custom stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- Navigation bar with link back to professional page -->
+    <nav>
+        <a href="../index.html">&#8592; Back to My Resume</a>
+        <a href="#about">About</a>
+        <a href="#movies">The Movies</a>
+        <a href="#characters">Characters</a>
+        <a href="#video">Watch</a>
+        <a href="#data">Star Wars Data</a>
+    </nav>
+
+    <!-- DIV 1: Header banner section -->
+    <div id="header-div">
+        <h1>&#11088; A Galaxy Far, Far Away &#11088;</h1>
+        <p style="color: #FFE81F; font-size: 1.2em; text-align: center;">
+            My lifelong love for the Star Wars universe
+        </p>
+    </div>
+
+    <!-- On-page anchor target -->
+    <a name="about"></a>
+
+    <!-- DIV 2: Main content area -->
+    <div id="content-div" style="margin: 30px auto; max-width: 900px; text-align: center; padding: 0 30px;">
+
+        <!-- About Section -->
+        <section id="about-section">
+            <h2>Why I Love Star Wars</h2>
+            <p>
+                Star Wars is more than just a movie franchise to me — it is a universe that has shaped
+                my imagination since childhood. From the very first notes of John Williams' iconic score
+                to the breathtaking lightsaber duels, everything about Star Wars fills me with wonder and
+                excitement. The stories of good versus evil, hope in the face of darkness, and the power
+                of friendship resonate with me deeply.
+            </p>
+            <p>
+                Whether it is the original trilogy, the prequels, (definitely NOT the sequels), or the series
+                series like The Mandalorian, Andor or The Clone Wars, I am always ready to dive back into a galaxy
+                far, far away.
+            </p>
+
+            <blockquote>
+                "Do. Or do not. There is no try." — Yoda
+            </blockquote>
+
+            <!-- Star Wars image 1 (free to use from Wikimedia) -->
+            <img src="../images/starwarssunset.webp"
+                 alt="Star Wars"/>
+        </section>
+
+        <!-- On-page anchor for characters section -->
+        <a name="characters"></a>
+
+        <!-- Characters Section with NESTED LISTS (requirement met here) -->
+        <section id="characters-section">
+            <h2>My Favorite Characters</h2>
+            <p>
+                The Star Wars universe is full of unforgettable characters. Here are my favorites,
+                ranked by trilogy, with reasons why I love each one:
+            </p>
+
+            <!--
+                REQUIREMENT MET: Ordered list (trilogies) with unordered lists nested inside
+            -->
+            <ol>
+                <li>Original Trilogy
+                    <ul>
+                        <li>Luke Skywalker — whiny baby</li>
+                        <li>Darth Vader — you know who he is</li>
+                        <li>Han Solo — scruffy looking nerf herder</li>
+                        <li>Princess Leia — royalty</li>
+                    </ul>
+                </li>
+                <li>Prequel Trilogy
+                    <ul>
+                        <li>Obi-Wan Kenobi — has the high ground</li>
+                        <li>Anakin Skywalker — the chosen one</li>
+                        <li>Darth Maul — terrifyingly awesome</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+    </div>
+    <!-- End of DIV 2 -->
+
+    <!-- On-page anchor for movies section -->
+    <a name="movies"></a>
+
+    <!-- DIV 3: Movies section -->
+    <div id="movies-div" style="margin: 30px auto; max-width: 900px; text-align: center; padding: 20px 30px;">
+        <h2>The Movies — My Rankings</h2>
+        <p>If I had to rank all the main Star Wars films, here is how I would order them:</p>
+        <ol>
+            <li>The Empire Strikes Back (1980)</li>
+            <li>Revenge of the Sith (2005)</li>
+            <li>Rogue One (2016)</li>
+            <li>Return of the Jedi (1983)</li>
+            <li>A New Hope (1977)</li>
+            <li>The Phantom Menace (1999)</li>
+            <li>Attack of the Clones (2002)</li>
+            <li>The Force Awakens (2015)</li>
+            <li>The Last Jedi (2017)</li>
+            <li>The Rise of Skywalker (2019)</li>
+        </ol>
+
+        <!-- Star Wars image 2 -->
+        <img src="../images/starwarsduel2.jpg"
+             alt="Star Wars"/>
+    </div>
+
+    <!-- Back inside main content for video and Tableau -->
+    <div id="content-div" style="margin: 30px auto; max-width: 900px; text-align: center; padding: 0 30px;">
+
+        <!-- On-page anchor for video section -->
+        <a name="video"></a>
+
+        <!-- EMBEDDED YOUTUBE VIDEO (requirement met here) -->
+        <section id="video-section">
+            <h2>The Chosen One...</h2>
+            <p>
+                Watch this
+            </p>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/DVtNve4qySA?si=efjLA4ZkuTZTIvr6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- On-page anchor for Tableau section -->
+        <a name="data"></a>
+
+        <!-- TABLEAU INTERACTIVE GRAPH (requirement met here) -->
+        <section id="tableau-section">
+            <h2>Star Wars Box Office Data</h2>
+            <p>
+                Star Wars is one of the highest-grossing film franchises in history. The interactive
+                Tableau visualization below shows box office performance data across the films.
+                You can hover over and interact with the chart!
+            </p>
+            <div class="tableau-container">
+                <div class='tableauPlaceholder' id='viz1' style='position: relative'>
+                    <noscript>
+                        <a href='#'>
+                            <div class='tableauPlaceholder' id='viz1776311358162' style='position: relative'><noscript><a href='#'><img alt='Star Wars Box Office Analysis ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;st&#47;starwarsboxoffice&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='starwarsboxoffice&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;st&#47;starwarsboxoffice&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776311358162');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.minWidth='420px';vizElement.style.maxWidth='1450px';vizElement.style.width='100%';vizElement.style.minHeight='587px';vizElement.style.maxHeight='887px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.minWidth='420px';vizElement.style.maxWidth='1450px';vizElement.style.width='100%';vizElement.style.minHeight='587px';vizElement.style.maxHeight='887px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='1027px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>' style='border: none' />
+                        </a>
+                    </noscript>
+                    <object class='tableauViz' style='display:none;'>
+                        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                        <param name='embed_code_version' value='3' />
+                        <param name='site_root' value='' />
+                        <param name='name' value='StarWarsBoxOffice/Dashboard1' />
+                        <param name='tabs' value='no' />
+                        <param name='toolbar' value='yes' />
+                        <param name='animate_transition' value='yes' />
+                        <param name='display_static_image' value='yes' />
+                        <param name='display_spinner' value='yes' />
+                        <param name='display_overlay' value='yes' />
+                        <param name='display_count' value='yes' />
+                    </object>
+                </div>
+                <script type='text/javascript'>
+                    var divElement = document.getElementById('viz1');
+                    var vizElement = divElement.getElementsByTagName('object')[0];
+                    vizElement.style.width = '100%';
+                    vizElement.style.height = '600px';
+                    var scriptElement = document.createElement('script');
+                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                </script>
+            </div>
+        </section>
+
+        <!-- Final section -->
+         <div style="text-align:center; margin:50px 0;">
+    <h2>⚔️ Lightsaber Duel Reaction Test ⚔️</h2>
+    <p>Wait for green... then strike like a Jedi!</p>
+
+    <div id="duelBox"
+         style="width:300px;height:200px;
+         margin:20px auto;
+         background-color:#333;
+         color:white;
+         display:flex;
+         align-items:center;
+         justify-content:center;
+         font-size:18px;
+         cursor:pointer;
+         border-radius:10px;">
+        Click "Start Duel"
+    </div>
+
+    <button onclick="startDuel()" style="padding:10px 20px; font-size:16px;">
+        Start Duel
+    </button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script>
+let startTime;
+let waiting = false;
+let timeout;
+
+const box = document.getElementById("duelBox");
+const result = document.getElementById("result");
+
+function startDuel() {
+    result.textContent = "";
+    box.textContent = "Get Ready...";
+    box.style.backgroundColor = "#333";
+
+    waiting = true;
+    startTime = null;
+
+    let delay = Math.random() * 3000 + 2000;
+
+    timeout = setTimeout(() => {
+        box.style.backgroundColor = "green";
+        box.textContent = "CLICK NOW!";
+        startTime = new Date().getTime();
+        waiting = false;
+    }, delay);
+}
+
+box.addEventListener("click", () => {
+    // ❌ clicked too early
+    if (!startTime && waiting) {
+        result.textContent = "⚠️ Too soon! You panicked like a young Padawan.";
+        clearTimeout(timeout);
+        waiting = false;
+        return;
+    }
+
+    // ignore clicks before game starts
+    if (!startTime) return;
+
+    let reactionTime = new Date().getTime() - startTime;
+
+    let rank = "";
+    
+    // 🏆 ranking system
+    if (reactionTime < 200) {
+        rank = "🟢 Jedi Master — The Force is strong with you.";
+    } else if (reactionTime < 350) {
+        rank = "🔵 Jedi Knight — Solid reflexes.";
+    } else if (reactionTime < 500) {
+        rank = "🟡 Padawan — Still training...";
+    } else {
+        rank = "🔴 Stormtrooper Aim — You never had a chance 😂";
+    }
+
+    box.style.backgroundColor = "#333";
+    box.textContent = "Click Start Duel to try again";
+
+    result.innerHTML =
+        "⚡ Reaction Time: <b>" + reactionTime + " ms</b><br>" +
+        rank;
+
+    startTime = null;
+});
+</script>
+        <section>
+            <h2>May the Force Be With You</h2>
+            <p>
+                Thank you for visiting my Star Wars page! Whether you are a lifelong fan or brand new
+                to the saga, I hope this page gives you a sense of just how much this universe means
+                to me. Star Wars taught me that even in the darkest times, there is always hope —
+                and that is a lesson worth carrying into everyday life.
+            </p>
+            <!-- On-page anchor jump link (requirement met) -->
+            <p style="text-align: center;">
+                <a href="#about" style="color: #FFE81F; font-size: 1.1em;">&#8593; Back to the top</a>
+            </p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created by [Logan Mullen] &nbsp;|&nbsp; BYU I.S. 201 &nbsp;|&nbsp; Star Wars &trade; Lucasfilm Ltd.</p>
+        <p><a href="../index.html" style="color: #FFE81F;">&#8592; Return to My Resume Page</a></p>
+    </footer>
+
+</body>
+</html>
